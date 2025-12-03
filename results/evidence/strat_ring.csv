@@ -1,0 +1,10 @@
+stratum,metric,mean,ci_low,ci_high,N
+reduced(<40),LFOR,0.0,0.0,0.0,2
+reduced(<40),ACS,0.0,0.0,0.0,2
+reduced(<40),FWIOU,0.0,0.0,0.0,2
+mid(40–50),LFOR,0.0,,,1
+mid(40–50),ACS,0.0,,,1
+mid(40–50),FWIOU,0.0,,,1
+preserved(>50),LFOR,0.0,0.0,0.0,4
+preserved(>50),ACS,0.0,0.0,0.0,4
+preserved(>50),FWIOU,0.0,0.0,0.0,4
