@@ -7,4 +7,7 @@ data
 .pt
 .pth
 .zip
+*.pt
+*.pth
+!results/checkpoints/best.pt
 EOF
