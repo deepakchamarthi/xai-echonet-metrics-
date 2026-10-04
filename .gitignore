@@ -11,3 +11,9 @@ data
 *.pth
 !results/checkpoints/best.pt
 EOF
+
+# Local reviewer execution files; never add dataset, outputs or caches.
+/paper_reproduction/__pycache__/
+/paper_reproduction/.venv/
+/paper_reproduction/reviewer_private/
+/paper_reproduction/execution/

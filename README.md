@@ -1,4 +1,14 @@
-# EchoNet-XAI: Quantitative Grad-CAM Metrics for Cardiac EF Models
+# EchoNet fixed-predictor Grad-CAM analysis
+
+For the current paper, use [`paper_reproduction/`](paper_reproduction/README.md), which contains the executed `q3q4_reconstruction_v1` analysis code, the archived configuration, dependencies and checkpoint verification instructions. The verified epoch-2 weights are at [`results/checkpoints/best.pt`](results/checkpoints/best.pt) and require **Git LFS**. Their SHA256 is `fe2d4cb465c39f4634b548d31b9f6af8da6e4ec2c47c75022fef69013b8c1771` (125,897,468 bytes). This replaces the incomplete checkpoint previously at that path.
+
+The current code uses LV cavity attribution mass and standard IoU with a translated-mask control. Full execution requires authorised EchoNet data and external cohort ledgers; the archived configuration retains its original paths and hash guards. Checkpoint verification itself uses the CPU and does not require the dataset. No training recipe is asserted and no new experiment was run for this code/weights publication.
+
+The older `src/` and result files remain historical material. Their metric definitions and measurements are not used as evidence for the current analysis. The following earlier README is retained for historical context only; its statements about the paper and reference results do not describe the current protocol. The [previous repository version](https://github.com/deepakchamarthi/xai-echonet-metrics-/tree/c836743cd496f4de202e5fdf5d6770c88c99e9c7) preserves the original contents.
+
+---
+
+## Historical README: EchoNet-XAI quantitative metrics
 
 This repository contains the core code and reference results for a quantitative Explainable AI (XAI – Explainable Artificial Intelligence) framework on the EchoNet-Dynamic echocardiography dataset. The goal is to move beyond purely visual Grad-CAM inspection and provide **four physiologically grounded metrics**:
 

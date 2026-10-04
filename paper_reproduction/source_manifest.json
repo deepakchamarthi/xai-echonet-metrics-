@@ -1,0 +1,25 @@
+{
+  "protocol_id": "q3q4_reconstruction_v1",
+  "scope": "Executed analysis source, archived configuration and fixed predictor weights. Dataset, cohort records, results and manuscript are not added by this commit.",
+  "source_sha256": {
+    "audit_cached_results.py": "16bb1f52530f11831300f021d8feb27a34324f15141ddba3c9fbbcb7a9d838b2",
+    "freeze_protocol.py": "99928ef8c0fa6e17d159d8fda8c33878a1651349e15f23bc99d1e5e8c44d29c2",
+    "model_recovered.py": "0c96011e10671d5d4226e0043c115555e8e5a73867b9c22bbc2cbc0efaa3a1f7",
+    "official_echo_loader_snapshot.py": "96f28baeda8dc135f017f91981440de1bdee2e4c9506d2d27cd9ecaca9b981e1",
+    "package_acceptance.py": "cd0cba46c013b0a1c3cbd285c54d655811e96e0eff097aea06fea98b89646168",
+    "repair_seed_encoding.py": "45a03343bb1c3c5e032ba89b0a050b16bed3217324066790b8699127b6edc847",
+    "run_localization.py": "cf840aa08628fb0719e47f2bd58bb3c1093342705e75406cbae64ba63b614358",
+    "summarize_results.py": "7e7c821facc3462be16c10030782c3426ea17c445da1fb9320da0a1528df74d2",
+    "configs/q3q4_reconstruction_v1.yaml": "9f1d91e096924b419f0821d9b1fbdab65ca022e556d651f0c776ce5b05c89d6b"
+  },
+  "checkpoint": {
+    "path": "../results/checkpoints/best.pt",
+    "sha256": "fe2d4cb465c39f4634b548d31b9f6af8da6e4ec2c47c75022fef69013b8c1771",
+    "bytes": 125897468,
+    "epoch": 2
+  },
+  "configuration_is_archived": true,
+  "training_arguments": "The original executed training arguments were not independently reconstructed. No training recipe is asserted by this package.",
+  "evidence_bundle": "https://drive.google.com/file/d/1hhY3PrQ4A4aVahXUxUx1tG6umf-Y3xrK/view",
+  "execution_status": "Packaging and checkpoint verification only; no new experimental execution."
+}

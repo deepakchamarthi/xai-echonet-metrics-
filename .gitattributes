@@ -1,0 +1,4 @@
+# Preserve archived source/configuration bytes used by SHA256 freeze checks.
+/paper_reproduction/** -text
+# The verified 125,897,468-byte checkpoint exceeds the normal Git blob limit.
+/results/checkpoints/best.pt filter=lfs diff=lfs merge=lfs -text
