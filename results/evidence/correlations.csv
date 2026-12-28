@@ -1,9 +1,0 @@
-metric,spearman_r,p_value
-lfor_cav,,
-acs_cav,,
-fwiou_cav,,
-bdi_cav,-0.28571428571428575,0.5345092286010406
-lfor_ring,,
-acs_ring,,
-fwiou_ring,,
-bdi_ring,-0.28571428571428575,0.5345092286010406

@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "fe2d4cb465c39f4634b548d31b9f6af8da6e4ec2c47c75022fef69013b8c1771",
+  "dataset_sha256": {
+    "FileList.csv": "31942534b7bb3debb9f0f3de42af2fb4342f7ea918b32a4095a0b66e91fbace1",
+    "VolumeTracings.csv": "a51a49a8294b031cac7dfb2dc01e02e6efef93a8a1b9d58d607be12ab5a716e7"
+  },
+  "cohort_seed": 20261222,
+  "weight_seeds": [11, 29, 47]
+}
